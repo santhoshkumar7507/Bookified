@@ -93,3 +93,67 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to experience Bookified!
+
+
+---
+
+## 📂 Project Architecture
+
+```
+Bookified/
+├── my-app/
+│   ├── app/
+│   │   ├── (root)/                  # Main application routes & dashboard
+│   │   │   ├── books/new/           # Upload new book interface
+│   │   │   ├── subscriptions/       # Billing and plan tier selection
+│   │   │   └── page.tsx             # Home landing & library explorer
+│   │   ├── api/                     # Backend API handlers (e.g., upload)
+│   │   ├── books/[slug]/            # Book reader and interactive AI voice room
+│   │   ├── sign-in/                 # Clerk sign-in page
+│   │   ├── sign-up/                 # Clerk sign-up page
+│   │   └── layout.tsx               # Root layout with ClerkProvider & Navbar
+│   ├── components/
+│   │   ├── BookCard.tsx             # Book preview card
+│   │   ├── FileUploader.tsx         # Drag-and-drop PDF uploader
+│   │   ├── HeroSection.tsx          # Landing hero component
+│   │   ├── Navbar.tsx               # Global navigation bar
+│   │   ├── Transcript.tsx           # Real-time voice conversation transcripts
+│   │   ├── UploadForm.tsx           # Multi-step book creation form
+│   │   ├── VapiControls.tsx         # Audio call controls (start, mute, end)
+│   │   ├── VoiceSelector.tsx        # Voice persona and accent picker
+│   │   └── ui/                      # Base UI design system components
+│   ├── database/                    # Mongoose database models & connection
+│   ├── hooks/
+│   │   └── useVapi.ts               # Custom hook managing Vapi voice sessions
+│   ├── lib/                         # Utility helpers, constants, and types
+│   ├── public/                      # Static assets & icons
+│   └── package.json                 # Next.js dependencies & scripts
+└── README.md
+```
+
+---
+
+## 💡 How It Works
+
+1. **Upload & Parse**: Users upload a PDF book. The application extracts cover art and processes text content using `pdfjs-dist` and stores the document securely on Vercel Blob.
+2. **Library Management**: Book metadata and user libraries are saved in MongoDB.
+3. **Voice AI Session**: When opening a book, users initiate a voice call powered by Vapi AI. The agent assumes the persona of the book's context, answering questions and narrating key concepts in real-time.
+4. **Live Transcriptions**: As conversation progresses, spoken dialogue is simultaneously rendered into readable transcripts on screen.
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/santhoshkumar7507/Bookified/issues).
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'feat: add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+---
+
+## 📄 License
+
+This project is open-source and available under the [MIT License](LICENSE).
