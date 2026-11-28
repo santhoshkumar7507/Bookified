@@ -34,3 +34,62 @@
 - **Database & ODM**: MongoDB & Mongoose
 - **File Storage**: Vercel Blob (`@vercel/blob`)
 - **PDF Processing**: `pdfjs-dist`
+
+
+---
+
+## 🚀 Getting Started
+
+Follow the steps below to set up and run the Bookified application locally.
+
+### Prerequisites
+
+Ensure you have the following installed on your machine:
+- **Node.js** (v20.x or later recommended)
+- **npm**, **yarn**, or **pnpm**
+- **MongoDB** instance (local or MongoDB Atlas connection URI)
+- Accounts for **Clerk**, **Vapi AI**, and **Vercel Blob**
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/santhoshkumar7507/Bookified.git
+cd Bookified/my-app
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Environment Variables Configuration
+
+Create a `.env.local` file inside the `my-app` directory and populate it with your API keys:
+
+```env
+# Clerk Authentication
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_...
+CLERK_SECRET_KEY=sk_test_...
+NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
+NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
+NEXT_PUBLIC_CLERK_BILLING_ENABLED=true
+
+# Database (MongoDB)
+MONGODB_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/bookified?retryWrites=true&w=majority
+
+# Vapi AI (Voice Assistant)
+NEXT_PUBLIC_VAPI_API_KEY=your_vapi_public_api_key
+NEXT_PUBLIC_ASSISTANT_ID=your_vapi_assistant_id
+
+# Vercel Blob (PDF & File Storage)
+BLOB_READ_WRITE_TOKEN=vercel_blob_rw_...
+```
+
+### 4. Run the Development Server
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to experience Bookified!
