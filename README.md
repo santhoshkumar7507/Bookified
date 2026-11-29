@@ -218,6 +218,20 @@ Vapi AI Function Tool Call webhook for dynamic book content grounding:
 
 ---
 
+## 💳 Subscription Plans & Quota Limits
+
+Bookified features multi-tiered subscription plans powered by Clerk Billing (or native fallback UI):
+
+| Plan Tier | Max Books | Monthly Sessions | Session Length | Session History |
+| :--- | :--- | :--- | :--- | :--- |
+| **Free** | 1 Book | 5 Sessions | 5 minutes | ❌ Disabled |
+| **Standard** | 10 Books | 100 Sessions | 15 minutes | ✅ Enabled |
+| **Pro** | 100 Books | Unlimited | 60 minutes | ✅ Enabled |
+
+To enable automated checkout via Clerk & Stripe, set `NEXT_PUBLIC_CLERK_BILLING_ENABLED=true` in your `.env.local` and connect your Stripe account within the [Clerk Dashboard](https://dashboard.clerk.com/~/billing/settings).
+
+---
+
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/santhoshkumar7507/Bookified/issues).
