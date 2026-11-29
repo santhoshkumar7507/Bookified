@@ -232,6 +232,56 @@ To enable automated checkout via Clerk & Stripe, set `NEXT_PUBLIC_CLERK_BILLING_
 
 ---
 
+## 🌐 Production Deployment
+
+The easiest way to deploy Bookified is using the [Vercel Platform](https://vercel.com/):
+
+1. **Push your code** to GitHub.
+2. **Import the repository** into Vercel and set the Root Directory to `my-app`.
+3. **Configure Environment Variables** in the Vercel Project Settings matching `.env.local`:
+   - `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` & `CLERK_SECRET_KEY`
+   - `MONGODB_URI`
+   - `NEXT_PUBLIC_VAPI_API_KEY` & `NEXT_PUBLIC_ASSISTANT_ID`
+   - `BLOB_READ_WRITE_TOKEN`
+4. **Deploy**: Vercel will automatically build and deploy your Next.js application.
+
+---
+
+## 🛠️ Troubleshooting & FAQ
+
+<details>
+<summary><b>1. Microphone permissions blocked during Vapi voice call</b></summary>
+
+Ensure your browser has granted microphone access permissions to `localhost:3000` or your production domain. On Chrome, verify via `Settings > Privacy & Security > Site Settings > Microphone`.
+</details>
+
+<details>
+<summary><b>2. Mongoose / MongoDB connection errors</b></summary>
+
+Ensure your MongoDB Atlas network access IP whitelist includes `0.0.0.0/0` (allow all) or your specific IP address. Also check that your connection string has proper URL encoding for special characters in the password.
+</details>
+
+<details>
+<summary><b>3. Vercel Blob 401 Unauthorized on file upload</b></summary>
+
+Verify that your `BLOB_READ_WRITE_TOKEN` is set properly in `.env.local` and that you are signed into the app with Clerk, as anonymous uploads are rejected for security.
+</details>
+
+---
+
+## 🗺️ Roadmap
+
+- [x] PDF Book Upload with cover extraction
+- [x] Real-time voice interaction with Vapi AI
+- [x] Clerk authentication & subscription tiers
+- [x] Synchronized speech transcription UI
+- [ ] EPUB & MOBI format support
+- [ ] Multi-lingual book translation and narration
+- [ ] Exportable discussion summaries & study notes
+
+
+---
+
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/santhoshkumar7507/Bookified/issues).
