@@ -198,6 +198,26 @@ Tracks AI call usage and voice minutes for billing quotas:
 
 ---
 
+## 🔌 API Endpoints & Real-time Tool Calling
+
+Bookified provides specialized backend endpoints to power secure client uploads and real-time voice retrieval:
+
+### 1. `POST /api/upload`
+Secured with Clerk authentication for direct client-to-cloud uploads via Vercel Blob:
+- **Authentication**: Requires active Clerk session (`userId`).
+- **Supported Formats**: `application/pdf`, `image/jpeg`, `image/png`, `image/webp`.
+- **Limits**: Maximum 50MB for PDF documents, 10MB for cover images.
+- **Workflow**: Generates a pre-signed client upload token with user metadata attached.
+
+### 2. `POST /api/vapi/search-book`
+Vapi AI Function Tool Call webhook for dynamic book content grounding:
+- **Purpose**: Called in real time by Vapi voice assistants during an active conversation.
+- **Parameters**: `bookId` (MongoDB ID) and `query` (user's spoken search intent).
+- **Execution**: Queries indexed `BookSegment` models for semantic and full-text matches, returning the top relevant passages to ground the voice response accurately.
+- **Health Check**: `GET /api/vapi/search-book` returns `{ status: "ok" }`.
+
+---
+
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/santhoshkumar7507/Bookified/issues).
