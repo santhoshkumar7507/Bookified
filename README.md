@@ -142,6 +142,29 @@ Bookified/
 
 ---
 
+## 🎙️ Voice AI Personas & Audio Tuning
+
+Bookified integrates **Vapi AI** with **ElevenLabs** speech synthesis models, delivering human-like, dynamic book reading and discussion.
+
+### Available Voice Personas
+
+| Voice | Gender | Persona & Accent | Character Profile |
+| :--- | :--- | :--- | :--- |
+| **Rachel** *(Default)* | Female | Young American | Calm, clear, and articulate — optimal for non-fiction and learning |
+| **Sarah** | Female | Young American | Soft, approachable, and engaging — great for storytelling |
+| **Dave** | Male | British-Essex | Casual, energetic, and conversational |
+| **Daniel** | Male | British | Authoritative, warm, and resonant — ideal for deep analysis |
+| **Chris** | Male | American | Relaxed, friendly, and easy-going |
+
+### Voice Settings Reference
+
+- **Stability (`0.45`)**: Balanced for natural emotional inflection without voice cracks.
+- **Similarity Boost (`0.75`)**: High clarity while maintaining distinct voice identity.
+- **Speed (`1.0x`)**: Natural conversational cadence.
+- **Smart Turn-Taking**: Configured with 0.4s endpoint wait time, backchanneling, and background denoising to prevent awkward interruptions.
+
+---
+
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/santhoshkumar7507/Bookified/issues).
