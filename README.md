@@ -165,6 +165,39 @@ Bookified integrates **Vapi AI** with **ElevenLabs** speech synthesis models, de
 
 ---
 
+## 🗄️ Database Architecture & Data Models
+
+Bookified utilizes **MongoDB** via **Mongoose** with indexed schemas designed for scalable text search and session tracking:
+
+### 1. `Book` Model
+Represents the primary book entity associated with a user:
+- `clerkId` *(String, indexed)*: The owner's Clerk user ID.
+- `title` & `slug` *(String, unique)*: Human-readable title and URL-friendly unique identifier.
+- `author` *(String)*: Author of the work.
+- `persona` *(String)*: Custom AI prompt directive/persona context for the book.
+- `fileURL` & `fileBlobKey` *(String)*: Vercel Blob document endpoint and key.
+- `coverURL` & `coverBlobKey` *(String)*: Book cover image endpoint and storage key.
+- `fileSize` *(Number)*: Document size in bytes.
+- `totalSegments` *(Number)*: Count of processed text chunks.
+
+### 2. `BookSegment` Model
+Stores processed and parsed chunks of the PDF for context retrieval:
+- `bookId` *(ObjectId, ref: 'Book')*: Parent book reference.
+- `content` *(String)*: The raw textual segment content *(indexed for full-text search)*.
+- `segmentIndex` *(Number)*: Sequential position within the book.
+- `pageNumber` *(Number, indexed)*: Corresponding page in the original PDF.
+- `wordCount` *(Number)*: Token/word estimation for context sizing.
+
+### 3. `VoiceSession` Model
+Tracks AI call usage and voice minutes for billing quotas:
+- `clerkId` *(String, indexed)*: Clerk user ID.
+- `bookId` *(ObjectId, ref: 'Book')*: The book engaged during the call.
+- `startedAt` & `endedAt` *(Date)*: Call lifecycle timestamps.
+- `durationSeconds` *(Number)*: Call length used to compute subscription usage.
+- `billingPeriodStart` *(Date, indexed)*: Active billing cycle start date.
+
+---
+
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/santhoshkumar7507/Bookified/issues).
