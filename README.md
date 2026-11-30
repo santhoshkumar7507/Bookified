@@ -1,4 +1,4 @@
-# 📚 Bookified
+#  Bookified
 
 > **Transform your books into interactive AI conversations.** Upload PDF books, explore a personal digital library, and chat with your literature in real time using AI voice synthesis
 
@@ -11,7 +11,7 @@
 
 ---
 
-## ✨ Features
+##  Features
 
 - **📖 Interactive AI Voice Conversations**: Chat directly with your uploaded books using real-time voice powered by Vapi AI.
 - **🎙️ Customizable Voice Selection**: Choose between diverse voice profiles and styles for dynamic audio responses.
@@ -24,7 +24,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Framework**: Next.js 16 (App Router & Turbopack)
 - **Frontend**: React 19, TypeScript
@@ -38,7 +38,7 @@
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 Follow the steps below to set up and run the Bookified application locally.
 
