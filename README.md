@@ -1,6 +1,6 @@
 # 📚 Bookified
 
-> **Transform your books into interactive AI conversations.** Upload PDF books, explore a personal digital library, and chat with your literature in real time using AI voice synthesis.
+> **Transform your books into interactive AI conversations.** Upload PDF books, explore a personal digital library, and chat with your literature in real time using AI voice synthesis
 
 [![Next.js](https://img.shields.io/badge/Next.js-16.4-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
