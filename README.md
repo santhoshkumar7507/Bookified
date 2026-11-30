@@ -65,7 +65,11 @@ npm install
 
 ### 3. Environment Variables Configuration
 
-Create a `.env.local` file inside the `my-app` directory and populate it with your API keys:
+Copy the example environment template or create a `.env.local` file inside the `my-app` directory and populate it with your API keys:
+
+```bash
+cp my-app/.env.example my-app/.env.local
+```
 
 ```env
 # Clerk Authentication
@@ -101,13 +105,16 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to experie
 
 ```
 Bookified/
+├── .github/
+│   └── workflows/
+│       └── lint.yml                 # Automated CI linting & quality checks
 ├── my-app/
 │   ├── app/
 │   │   ├── (root)/                  # Main application routes & dashboard
 │   │   │   ├── books/new/           # Upload new book interface
 │   │   │   ├── subscriptions/       # Billing and plan tier selection
 │   │   │   └── page.tsx             # Home landing & library explorer
-│   │   ├── api/                     # Backend API handlers (e.g., upload)
+│   │   ├── api/                     # Backend API handlers (e.g., upload, vapi search)
 │   │   ├── books/[slug]/            # Book reader and interactive AI voice room
 │   │   ├── sign-in/                 # Clerk sign-in page
 │   │   ├── sign-up/                 # Clerk sign-up page
@@ -127,8 +134,11 @@ Bookified/
 │   │   └── useVapi.ts               # Custom hook managing Vapi voice sessions
 │   ├── lib/                         # Utility helpers, constants, and types
 │   ├── public/                      # Static assets & icons
+│   ├── .env.example                 # Template environment variables
 │   └── package.json                 # Next.js dependencies & scripts
-└── README.md
+├── .gitignore                       # Repository ignore rules
+├── CONTRIBUTING.md                  # Contribution and development guidelines
+└── README.md                        # Documentation and architecture guide
 ```
 
 ---
@@ -284,13 +294,7 @@ Verify that your `BLOB_READ_WRITE_TOKEN` is set properly in `.env.local` and tha
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/santhoshkumar7507/Bookified/issues).
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'feat: add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+Contributions, issues, and feature requests are welcome! Please check out the [CONTRIBUTING.md](CONTRIBUTING.md) guide for setup instructions, commit conventions, and pull request guidelines. Feel free to also visit the [issues page](https://github.com/santhoshkumar7507/Bookified/issues).
 
 ---
 
