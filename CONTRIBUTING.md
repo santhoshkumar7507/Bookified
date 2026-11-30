@@ -4,7 +4,7 @@ Thank you for your interest in contributing to **Bookified**! We welcome communi
 
 ---
 
-## 🛠️ Development Setup
+##  Development Setup
 
 1. **Fork and clone the repository:**
    ```bash
@@ -30,7 +30,7 @@ Thank you for your interest in contributing to **Bookified**! We welcome communi
 
 ---
 
-## 🌿 Branching and Commit Standards
+##  Branching and Commit Standards
 
 - Create feature branches named after the feature or fix:
   - `feature/voice-persona-customization`
@@ -40,7 +40,7 @@ Thank you for your interest in contributing to **Bookified**! We welcome communi
 
 ---
 
-## 🧪 Quality Standards
+##  Quality Standards
 
 Before submitting a Pull Request, ensure that:
 1. `npm run lint` passes without errors.
@@ -49,7 +49,7 @@ Before submitting a Pull Request, ensure that:
 
 ---
 
-## 📬 Submitting a Pull Request
+##  Submitting a Pull Request
 
 1. Push your changes to your feature branch.
 2. Open a Pull Request pointing to `main`.
