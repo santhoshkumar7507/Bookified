@@ -101,7 +101,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to experie
 
 ---
 
-## 📂 Project Architecture
+##  Project Architecture
 
 ```
 Bookified/
