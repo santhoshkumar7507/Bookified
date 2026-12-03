@@ -175,7 +175,7 @@ Bookified integrates **Vapi AI** with **ElevenLabs** speech synthesis models, de
 
 ---
 
-## 🗄️ Database Architecture & Data Models
+##  Database Architecture & Data Models
 
 Bookified utilizes **MongoDB** via **Mongoose** with indexed schemas designed for scalable text search and session tracking:
 
