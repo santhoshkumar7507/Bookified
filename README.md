@@ -143,7 +143,7 @@ Bookified/
 
 ---
 
-## 💡 How It Works
+##  How It Works
 
 1. **Upload & Parse**: Users upload a PDF book. The application extracts cover art and processes text content using `pdfjs-dist` and stores the document securely on Vercel Blob.
 2. **Library Management**: Book metadata and user libraries are saved in MongoDB.
