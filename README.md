@@ -152,7 +152,7 @@ Bookified/
 
 ---
 
-## 🎙️ Voice AI Personas & Audio Tuning
+##  Voice AI Personas & Audio Tuning
 
 Bookified integrates **Vapi AI** with **ElevenLabs** speech synthesis models, delivering human-like, dynamic book reading and discussion.
 
