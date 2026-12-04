@@ -279,7 +279,7 @@ Verify that your `BLOB_READ_WRITE_TOKEN` is set properly in `.env.local` and tha
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [x] PDF Book Upload with cover extraction
 - [x] Real-time voice interaction with Vapi AI
