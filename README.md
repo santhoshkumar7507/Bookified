@@ -292,7 +292,7 @@ Verify that your `BLOB_READ_WRITE_TOKEN` is set properly in `.env.local` and tha
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions, issues, and feature requests are welcome! Please check out the [CONTRIBUTING.md](CONTRIBUTING.md) guide for setup instructions, commit conventions, and pull request guidelines. Feel free to also visit the [issues page](https://github.com/santhoshkumar7507/Bookified/issues).
 
