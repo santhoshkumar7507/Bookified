@@ -257,7 +257,7 @@ The easiest way to deploy Bookified is using the [Vercel Platform](https://verce
 
 ---
 
-## 🛠️ Troubleshooting & FAQ
+##  Troubleshooting & FAQ
 
 <details>
 <summary><b>1. Microphone permissions blocked during Vapi voice call</b></summary>
