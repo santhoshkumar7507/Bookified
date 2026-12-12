@@ -290,7 +290,7 @@ Verify that your `BLOB_READ_WRITE_TOKEN` is set properly in `.env.local` and tha
 - [ ] Exportable discussion summaries & study notes
 
 
----
+-----
 
 ##  Contributing
 
