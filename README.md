@@ -277,7 +277,7 @@ Ensure your MongoDB Atlas network access IP whitelist includes `0.0.0.0/0` (allo
 Verify that your `BLOB_READ_WRITE_TOKEN` is set properly in `.env.local` and that you are signed into the app with Clerk, as anonymous uploads are rejected for security.
 </details>
 
----
+-----
 
 ## Roadmap
 
