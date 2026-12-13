@@ -22,7 +22,7 @@
 - **🔍 Book Library & Search**: Explore, browse, and search through your personalized book collection.
 - **⚡ Modern Responsive UI**: Crafted with Tailwind CSS, Radix UI primitives, shadcn styling, and smooth animations.
 
----
+-----
 
 ##  Tech Stack
 
