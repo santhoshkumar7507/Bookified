@@ -141,7 +141,7 @@ Bookified/
 └── README.md                        # Documentation and architecture guide
 ```
 
----
+-----
 
 ##  How It Works
 
