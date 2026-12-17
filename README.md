@@ -206,7 +206,7 @@ Tracks AI call usage and voice minutes for billing quotas:
 - `durationSeconds` *(Number)*: Call length used to compute subscription usage.
 - `billingPeriodStart` *(Date, indexed)*: Active billing cycle start date.
 
----
+-----
 
 ## 🔌 API Endpoints & Real-time Tool Calling
 
