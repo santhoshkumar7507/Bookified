@@ -173,7 +173,7 @@ Bookified integrates **Vapi AI** with **ElevenLabs** speech synthesis models, de
 - **Speed (`1.0x`)**: Natural conversational cadence.
 - **Smart Turn-Taking**: Configured with 0.4s endpoint wait time, backchanneling, and background denoising to prevent awkward interruptions.
 
----
+-----
 
 ##  Database Architecture & Data Models
 
