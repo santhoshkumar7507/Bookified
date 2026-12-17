@@ -226,7 +226,7 @@ Vapi AI Function Tool Call webhook for dynamic book content grounding:
 - **Execution**: Queries indexed `BookSegment` models for semantic and full-text matches, returning the top relevant passages to ground the voice response accurately.
 - **Health Check**: `GET /api/vapi/search-book` returns `{ status: "ok" }`.
 
----
+-----
 
 ## 💳 Subscription Plans & Quota Limits
 
