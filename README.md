@@ -255,7 +255,7 @@ The easiest way to deploy Bookified is using the [Vercel Platform](https://verce
    - `BLOB_READ_WRITE_TOKEN`
 4. **Deploy**: Vercel will automatically build and deploy your Next.js application.
 
----
+-----
 
 ##  Troubleshooting & FAQ
 
