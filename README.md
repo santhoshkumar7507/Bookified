@@ -150,7 +150,7 @@ Bookified/
 3. **Voice AI Session**: When opening a book, users initiate a voice call powered by Vapi AI. The agent assumes the persona of the book's context, answering questions and narrating key concepts in real-time.
 4. **Live Transcriptions**: As conversation progresses, spoken dialogue is simultaneously rendered into readable transcripts on screen.
 
----
+-----
 
 ##  Voice AI Personas & Audio Tuning
 
