@@ -240,7 +240,7 @@ Bookified features multi-tiered subscription plans powered by Clerk Billing (or 
 
 To enable automated checkout via Clerk & Stripe, set `NEXT_PUBLIC_CLERK_BILLING_ENABLED=true` in your `.env.local` and connect your Stripe account within the [Clerk Dashboard](https://dashboard.clerk.com/~/billing/settings).
 
----
+-----
 
 ## 🌐 Production Deployment
 
